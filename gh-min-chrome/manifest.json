@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "GH Minimal",
+  "version": "1.0.0",
+  "description": "Simplifies the GH homepage to show only the repositories sidebar",
+  "permissions": ["storage", "activeTab"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "GH Minimal"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://github.com/", "https://github.com/dashboard", "https://github.com/dashboard/*"],
+      "css": ["content.css"],
+      "js": ["content.js"],
+      "run_at": "document_end"
+    }
+  ]
+}

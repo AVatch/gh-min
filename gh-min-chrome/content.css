@@ -1,0 +1,38 @@
+/* GitHub Minimal - Styles applied when extension is active */
+
+/* Hide main feed content (center column) */
+body.gh-min-active .feed-main,
+body.gh-min-active div[class*="col-md-8"][class*="col-lg-8"],
+body.gh-min-active .feed-content {
+  display: none !important;
+}
+
+/* Hide right sidebar (changelog/announcements) */
+body.gh-min-active .feed-right-sidebar,
+body.gh-min-active aside[class*="feed-right"],
+body.gh-min-active [class*="changelog"] {
+  display: none !important;
+}
+
+/* Style the repositories sidebar - center it and clean up */
+body.gh-min-active aside.feed-left-sidebar,
+body.gh-min-active aside[class*="feed-left-sidebar"] {
+  max-width: 400px !important;
+  margin: 0 auto !important;
+  background-color: transparent !important;
+  border: none !important;
+  position: relative !important;
+  float: none !important;
+}
+
+/* Adjust the feed container to center the sidebar */
+body.gh-min-active .feed-background,
+body.gh-min-active [class*="feed-background"] {
+  display: flex !important;
+  justify-content: center !important;
+}
+
+/* Hide the flex container that holds the columns, but keep sidebar */
+body.gh-min-active .d-md-flex.feed-background > div:not(.feed-left-sidebar):not([class*="feed-left"]) {
+  display: none !important;
+}
